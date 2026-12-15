@@ -39,7 +39,7 @@ def compareTo(s1, s2):
     if len(s2) == 0:
         return 1
 
-    # case 3: the current first characters differ compare their unicode values
+    # case 3: the current first characters differ and compare their unicode values
     if s1[0] != s2[0]:
         return ord(s1[0]) - ord(s2[0])
 
