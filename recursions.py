@@ -17,7 +17,6 @@ def gcd(a, b):
     
     ## finds the greatest common divisor of two integers using euclid's algorithm
     ## base case: when b is 0, the GCD is a.
-    ## recursive step: gcd(a, b) = gcd(b, a % b).
 
     if b == 0:
         return abs(a)
