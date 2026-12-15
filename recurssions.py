@@ -5,7 +5,7 @@ def fibonnaci(n):
     ## recursive step: F(n) = F(n - 1) + F(n - 2).
 
     if n < 0:
-        raise ValueError("Input must be a non-negative integer.")
+        raise ValueError("Input must be a non negative integer.")
     if n == 0:
         return 0
     if n == 1:
@@ -39,7 +39,7 @@ def compareTo(s1, s2):
     if len(s2) == 0:
         return 1
 
-    # case 3: the current first characters differ; compare their Unicode values
+    # case 3: the current first characters differ compare their unicode values
     if s1[0] != s2[0]:
         return ord(s1[0]) - ord(s2[0])
 
