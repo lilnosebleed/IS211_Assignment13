@@ -2,7 +2,6 @@ def fibonnaci(n):
     
     ## calculates the nth element of the fibonacci sequence recursive
     ## base cases: F(0) = 0, F(1) = 1.
-    ## recursive step: F(n) = F(n - 1) + F(n - 2).
 
     if n < 0:
         raise ValueError("Input must be a non negative integer.")
